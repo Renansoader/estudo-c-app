@@ -1,0 +1,14 @@
+[
+  {"linha": 13, "descricao": "x criado dentro de main, recebe 5.", "variaveis": {"x": 5}},
+  {"linha": 14, "descricao": "y criado dentro de main, recebe 3.", "variaveis": {"x": 5, "y": 3}},
+  {"linha": 16, "descricao": "main chama saudacao('R'). A execucao pula pra dentro da funcao saudacao (linha 8), levando o valor 'R'.", "variaveis": {"x": 5, "y": 3}},
+  {"linha": 8, "descricao": "Dentro de saudacao: o parametro letra recebe 'R'. Repare que x e y de main NAO aparecem aqui — cada funcao so enxerga suas proprias variaveis (escopo local).", "variaveis": {"letra": "R"}},
+  {"linha": 9, "descricao": "printf usa letra. Saida:\nOla, R!", "variaveis": {"letra": "R"}},
+  {"linha": 10, "descricao": "saudacao termina (e void, nao devolve valor). letra deixa de existir. Execucao volta pra main, logo apos a chamada (linha 16).", "variaveis": {"x": 5, "y": 3}},
+  {"linha": 18, "descricao": "main chama somar(x, y), ou seja, somar(5, 3). Execucao pula pra dentro de somar (linha 3).", "variaveis": {"x": 5, "y": 3}},
+  {"linha": 4, "descricao": "Dentro de somar: a recebe 5 (uma COPIA do valor de x), b recebe 3 (copia de y). resultado = a + b = 8.", "variaveis": {"a": 5, "b": 3, "resultado": 8}},
+  {"linha": 5, "descricao": "return resultado devolve o valor 8 pra quem chamou (main). somar termina — a, b e resultado deixam de existir.", "variaveis": {"a": 5, "b": 3, "resultado": 8}},
+  {"linha": 18, "descricao": "De volta em main: total recebe o valor devolvido por somar (8). x e y continuam intactos — somar so recebeu COPIAS, nao alterou os originais.", "variaveis": {"x": 5, "y": 3, "total": 8}},
+  {"linha": 19, "descricao": "Saida:\nTotal: 8", "variaveis": {"x": 5, "y": 3, "total": 8}},
+  {"linha": 21, "descricao": "return 0 encerra main(), programa termina com sucesso.", "variaveis": {"x": 5, "y": 3, "total": 8}}
+]

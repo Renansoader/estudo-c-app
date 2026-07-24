@@ -1,0 +1,19 @@
+[
+  {"linha": 5, "descricao": "quantidade recebe 3.", "variaveis": {"quantidade": 3}},
+  {"linha": 6, "descricao": "malloc pede ao sistema operacional um pedaco de memoria no HEAP (uma area diferente da stack, onde ficam as variaveis normais), do tamanho de 3 ints. Devolve um PONTEIRO pro inicio desse pedaco (ou NULL se nao conseguir alocar).", "variaveis": {"quantidade": 3, "numeros": "endereco no heap (dados ainda nao inicializados)"}},
+  {"linha": 8, "descricao": "Verifica se malloc falhou (devolveria NULL). Aqui numeros nao e NULL, entao o bloco do if e pulado.", "variaveis": {"quantidade": 3, "numeros": "endereco no heap (dados ainda nao inicializados)"}},
+  {"linha": 13, "descricao": "Primeiro for comeca: i=0.", "variaveis": {"quantidade": 3, "numeros": ["?", "?", "?"], "i": 0}},
+  {"linha": 14, "descricao": "numeros[0] = (0+1)*10 = 10.", "variaveis": {"quantidade": 3, "numeros": [10, "?", "?"], "i": 0}},
+  {"linha": 13, "descricao": "i incrementa para 1.", "variaveis": {"quantidade": 3, "numeros": [10, "?", "?"], "i": 1}},
+  {"linha": 14, "descricao": "numeros[1] = (1+1)*10 = 20.", "variaveis": {"quantidade": 3, "numeros": [10, 20, "?"], "i": 1}},
+  {"linha": 13, "descricao": "i incrementa para 2.", "variaveis": {"quantidade": 3, "numeros": [10, 20, "?"], "i": 2}},
+  {"linha": 14, "descricao": "numeros[2] = (2+1)*10 = 30.", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 2}},
+  {"linha": 13, "descricao": "i incrementa para 3. Testa i < quantidade (3 < 3, falso). Primeiro for termina.", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 3}},
+  {"linha": 17, "descricao": "Segundo for comeca: i=0.", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 0}},
+  {"linha": 18, "descricao": "Saida:\nnumeros[0] = 10", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 0}},
+  {"linha": 18, "descricao": "i incrementa, i=1. Saida:\nnumeros[1] = 20", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 1}},
+  {"linha": 18, "descricao": "i incrementa, i=2. Saida:\nnumeros[2] = 30", "variaveis": {"quantidade": 3, "numeros": [10, 20, 30], "i": 2}},
+  {"linha": 21, "descricao": "free devolve a memoria alocada de volta pro sistema operacional. A partir daqui, usar numeros[i] seria um erro grave (memoria liberada — chamado 'use after free').", "variaveis": {"quantidade": 3, "numeros": "memoria liberada"}},
+  {"linha": 22, "descricao": "Boa pratica: depois do free, zerar o ponteiro pra NULL. Assim, se por engano tentar usar numeros de novo, o erro fica facil de perceber (NULL e obviamente invalido), em vez de acessar memoria invalida silenciosamente.", "variaveis": {"quantidade": 3, "numeros": null}},
+  {"linha": 24, "descricao": "return 0 encerra main(), programa termina com sucesso.", "variaveis": {"quantidade": 3, "numeros": null}}
+]

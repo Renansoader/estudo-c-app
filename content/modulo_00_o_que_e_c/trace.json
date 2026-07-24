@@ -1,0 +1,22 @@
+[
+  {
+    "linha": 3,
+    "descricao": "O sistema operacional chama a funcao main(). Todo programa em C comeca a executar aqui, dentro das chaves { }.",
+    "variaveis": {}
+  },
+  {
+    "linha": 4,
+    "descricao": "printf le o texto entre aspas e manda para a tela. O \\n no final significa 'quebra de linha'. Saida ate agora:\nOla, mundo!",
+    "variaveis": {}
+  },
+  {
+    "linha": 5,
+    "descricao": "Segundo printf executa. Saida ate agora:\nOla, mundo!\nEste e meu primeiro programa em C.",
+    "variaveis": {}
+  },
+  {
+    "linha": 6,
+    "descricao": "return 0 encerra main() e avisa ao sistema operacional que o programa terminou SEM erro (por convencao, 0 = sucesso).",
+    "variaveis": {}
+  }
+]

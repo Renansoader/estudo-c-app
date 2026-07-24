@@ -1,0 +1,77 @@
+[
+  {
+    "linha": 4,
+    "descricao": "Variavel idade, tipo int, recebe 25.",
+    "variaveis": {"idade": 25}
+  },
+  {
+    "linha": 5,
+    "descricao": "Variavel altura, tipo float, recebe 1.75.",
+    "variaveis": {"idade": 25, "altura": 1.75}
+  },
+  {
+    "linha": 6,
+    "descricao": "Variavel inicial, tipo char, recebe o caractere 'R'.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R"}
+  },
+  {
+    "linha": 8,
+    "descricao": "soma = 10 + 3 = 13.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13}
+  },
+  {
+    "linha": 9,
+    "descricao": "resto = 10 % 3. 10 dividido por 3 da 3, sobra 1. resto = 1.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1}
+  },
+  {
+    "linha": 10,
+    "descricao": "divisao_inteira = 10 / 3. Os dois lados sao int, entao o resultado 3.333... e TRUNCADO para 3 (a parte decimal e descartada).",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3}
+  },
+  {
+    "linha": 11,
+    "descricao": "divisao_decimal = 10.0 / 3.0. Como os dois lados sao float, o resultado mantem as casas decimais: 3.333...",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 13,
+    "descricao": "printf com %d imprime o valor inteiro de idade. Saida:\nIdade: 25",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 14,
+    "descricao": "printf com %.2f imprime altura com 2 casas decimais. Saida:\nAltura: 1.75",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 15,
+    "descricao": "printf com %c imprime o caractere. Saida:\nInicial: R",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 16,
+    "descricao": "Saida:\nSoma: 13",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 17,
+    "descricao": "Saida:\nResto: 1",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 18,
+    "descricao": "Saida:\nDivisao inteira (10/3): 3 -- repare que nao aparece '3.33', e so '3'.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 19,
+    "descricao": "Saida:\nDivisao decimal (10.0/3.0): 3.33 -- aqui sim mantem a casa decimal, porque usamos 10.0 e 3.0.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  },
+  {
+    "linha": 21,
+    "descricao": "return 0 encerra main(), programa termina com sucesso.",
+    "variaveis": {"idade": 25, "altura": 1.75, "inicial": "R", "soma": 13, "resto": 1, "divisao_inteira": 3, "divisao_decimal": 3.33}
+  }
+]

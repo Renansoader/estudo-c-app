@@ -1,0 +1,27 @@
+[
+  {
+    "linha": 4,
+    "descricao": "Uma variavel chamada idade e criada, do tipo int (numero inteiro), e recebe o valor 20.",
+    "variaveis": {"idade": 20}
+  },
+  {
+    "linha": 5,
+    "descricao": "printf substitui %d pelo valor atual de idade (20). Saida ate agora:\nIdade atual: 20",
+    "variaveis": {"idade": 20}
+  },
+  {
+    "linha": 7,
+    "descricao": "O lado direito e calculado primeiro: idade + 1 = 20 + 1 = 21. Esse resultado e guardado de volta em idade, substituindo o valor antigo.",
+    "variaveis": {"idade": 21}
+  },
+  {
+    "linha": 8,
+    "descricao": "printf usa o novo valor de idade (21). Saida ate agora:\nIdade atual: 20\nDepois do aniversario: 21",
+    "variaveis": {"idade": 21}
+  },
+  {
+    "linha": 10,
+    "descricao": "return 0 encerra main(), programa termina com sucesso.",
+    "variaveis": {"idade": 21}
+  }
+]

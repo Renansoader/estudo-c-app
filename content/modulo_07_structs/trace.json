@@ -1,0 +1,10 @@
+[
+  {"linha": 13, "descricao": "aluno e criado como um Pessoa: um pacote com dois campos juntos (nome e idade), inicializados de uma vez com {\"Renan\", 20}.", "variaveis": {"aluno": {"nome": "Renan", "idade": 20}}},
+  {"linha": 15, "descricao": "aluno.nome acessa o campo nome dentro da struct (o ponto . e o acesso normal, quando voce tem a struct em si, nao um ponteiro). Saida:\nNome: Renan", "variaveis": {"aluno": {"nome": "Renan", "idade": 20}}},
+  {"linha": 16, "descricao": "Saida:\nIdade: 20", "variaveis": {"aluno": {"nome": "Renan", "idade": 20}}},
+  {"linha": 18, "descricao": "main chama aniversario(&aluno), passando o ENDERECO de aluno (nao uma copia da struct inteira). Execucao pula pra dentro de aniversario (linha 8).", "variaveis": {"aluno": {"nome": "Renan", "idade": 20}}},
+  {"linha": 9, "descricao": "Dentro de aniversario: p e um ponteiro pra Pessoa. p->idade e um atalho pra '(*p).idade' — acessa o campo idade da struct apontada por p. Como p guarda o endereco de aluno, essa atribuicao altera aluno.idade de verdade: vira 21.", "variaveis": {"p": "endereco de aluno"}},
+  {"linha": 10, "descricao": "aniversario termina (e void). p deixa de existir. Execucao volta pra main — aluno.idade agora vale 21.", "variaveis": {"aluno": {"nome": "Renan", "idade": 21}}},
+  {"linha": 19, "descricao": "Saida:\nIdade depois do aniversario: 21", "variaveis": {"aluno": {"nome": "Renan", "idade": 21}}},
+  {"linha": 21, "descricao": "return 0 encerra main(), programa termina com sucesso.", "variaveis": {"aluno": {"nome": "Renan", "idade": 21}}}
+]

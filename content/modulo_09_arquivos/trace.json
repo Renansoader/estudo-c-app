@@ -1,0 +1,18 @@
+[
+  {"linha": 4, "descricao": "fopen abre (ou cria) dados.txt no modo 'w' (write/escrita). Se o arquivo ja existisse, o conteudo antigo seria apagado. fopen devolve um ponteiro FILE*, que representa a conexao com o arquivo (ou NULL se der erro).", "variaveis": {"arquivo": "ponteiro para dados.txt (modo escrita)"}},
+  {"linha": 6, "descricao": "Verifica se fopen falhou. Aqui deu certo (arquivo != NULL), entao o bloco do if e pulado.", "variaveis": {"arquivo": "ponteiro para dados.txt (modo escrita)"}},
+  {"linha": 11, "descricao": "fprintf escreve texto formatado DENTRO do arquivo (funciona igual printf, mas o destino e o arquivo, nao a tela). Conteudo do arquivo agora: 'Ola, arquivo!\\n'", "variaveis": {"arquivo": "ponteiro para dados.txt (modo escrita)"}},
+  {"linha": 12, "descricao": "Mais uma linha escrita. Conteudo do arquivo agora: 'Ola, arquivo!\\nSegunda linha.\\n'", "variaveis": {"arquivo": "ponteiro para dados.txt (modo escrita)"}},
+  {"linha": 13, "descricao": "fclose fecha o arquivo, garantindo que tudo que foi escrito seja realmente salvo no disco (sem fclose, dados podem ficar so num buffer temporario e nunca chegar no arquivo de verdade).", "variaveis": {"arquivo": "fechado"}},
+  {"linha": 15, "descricao": "Saida na tela:\nArquivo escrito com sucesso.", "variaveis": {"arquivo": "fechado"}},
+  {"linha": 17, "descricao": "fopen abre o MESMO arquivo, agora no modo 'r' (read/leitura), pra ler o que acabou de ser escrito.", "variaveis": {"arquivo": "fechado", "leitura": "ponteiro para dados.txt (modo leitura)"}},
+  {"linha": 19, "descricao": "Verifica se essa segunda abertura falhou. Deu certo, entao pula o if.", "variaveis": {"arquivo": "fechado", "leitura": "ponteiro para dados.txt (modo leitura)"}},
+  {"linha": 24, "descricao": "linha e um buffer (array de char) de 100 posicoes, onde cada linha lida do arquivo vai ser guardada temporariamente.", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "(vazio)"}},
+  {"linha": 25, "descricao": "fgets le uma linha inteira do arquivo (ate encontrar quebra de linha ou o arquivo acabar) e guarda em linha. Leu 'Ola, arquivo!\\n'. Como nao devolveu NULL, entra no corpo do while.", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "Ola, arquivo!\n"}},
+  {"linha": 26, "descricao": "Saida:\nLido: Ola, arquivo!", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "Ola, arquivo!\n"}},
+  {"linha": 25, "descricao": "fgets le a proxima linha: 'Segunda linha.\\n'.", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "Segunda linha.\n"}},
+  {"linha": 26, "descricao": "Saida:\nLido: Segunda linha.", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "Segunda linha.\n"}},
+  {"linha": 25, "descricao": "fgets tenta ler de novo, mas o arquivo acabou (chegou no EOF, end of file — fim do arquivo). Nesse caso fgets devolve NULL, e o while termina.", "variaveis": {"leitura": "ponteiro para dados.txt (modo leitura)", "linha": "Segunda linha.\n"}},
+  {"linha": 29, "descricao": "fclose fecha o arquivo de leitura.", "variaveis": {"leitura": "fechado"}},
+  {"linha": 31, "descricao": "return 0 encerra main(), programa termina com sucesso.", "variaveis": {"leitura": "fechado"}}
+]

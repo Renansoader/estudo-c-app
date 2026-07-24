@@ -1,0 +1,12 @@
+[
+  {"linha": 8, "descricao": "valor e criado, tipo int, recebe 5. Fica guardado em algum endereco de memoria (uma 'casa' na memoria do computador).", "variaveis": {"valor": 5}},
+  {"linha": 9, "descricao": "ponteiro NAO guarda um numero comum: guarda o ENDERECO de memoria onde valor esta armazenado. O & antes de valor significa 'endereco de'.", "variaveis": {"valor": 5, "ponteiro": "endereco de valor"}},
+  {"linha": 11, "descricao": "Saida:\nValor: 5", "variaveis": {"valor": 5, "ponteiro": "endereco de valor"}},
+  {"linha": 12, "descricao": "Imprime o endereco real de valor (algo como 0x61fe1c). Esse numero MUDA a cada execucao do programa — nao existe endereco fixo, e normal.", "variaveis": {"valor": 5, "ponteiro": "endereco de valor"}},
+  {"linha": 13, "descricao": "*ponteiro significa 'va no endereco guardado em ponteiro e pegue o valor que esta la' (isso se chama dereferenciar). Resultado: 5, o mesmo valor de valor. Saida:\nValor via ponteiro (*ponteiro): 5", "variaveis": {"valor": 5, "ponteiro": "endereco de valor"}},
+  {"linha": 15, "descricao": "main chama dobrar(&valor), passando o ENDERECO de valor (nao uma copia do numero). Execucao pula pra dentro de dobrar (linha 3).", "variaveis": {"valor": 5, "ponteiro": "endereco de valor"}},
+  {"linha": 4, "descricao": "Dentro de dobrar: numero e um ponteiro que guarda o endereco de valor. *numero = *numero * 2 vai nesse endereco, le o 5 que esta la, multiplica por 2, e ESCREVE 10 de volta naquele mesmo lugar — ou seja, altera valor diretamente (nao uma copia, diferente do modulo de funcoes).", "variaveis": {"numero": "endereco de valor"}},
+  {"linha": 5, "descricao": "dobrar termina (e void). numero deixa de existir. Execucao volta pra main. valor agora vale 10, porque foi alterado atraves do endereco.", "variaveis": {"valor": 10, "ponteiro": "endereco de valor"}},
+  {"linha": 16, "descricao": "Saida:\nValor depois de dobrar: 10", "variaveis": {"valor": 10, "ponteiro": "endereco de valor"}},
+  {"linha": 18, "descricao": "return 0 encerra main(), programa termina com sucesso.", "variaveis": {"valor": 10, "ponteiro": "endereco de valor"}}
+]
